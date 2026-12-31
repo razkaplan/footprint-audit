@@ -1,0 +1,14 @@
+interface:
+  display_name: Footprint Audit
+  short_description: Review posts by topic, then act on your choices
+  default_prompt: Run $footprint-audit and build my private review dashboard first.
+    Wait for my selections before taking action.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
